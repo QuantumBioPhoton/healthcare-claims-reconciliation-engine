@@ -1,0 +1,92 @@
+{
+  "summary": {
+    "submission_records": 3,
+    "remittance_records": 3,
+    "exact_remittance_duplicates": 0,
+    "identity_conflicts": 0,
+    "reconciled": 1,
+    "review": 3,
+    "eligible_charge": "150.00",
+    "eligible_payment": "105.00",
+    "eligible_adjustments": "45.00",
+    "eligible_patient_responsibility": "15.00"
+  },
+  "claims": [
+    {
+      "claim_control": "C100",
+      "status": "RECONCILED",
+      "submitted_charge": "150.00",
+      "remitted_payment": "105.00",
+      "remittance_identities": [
+        [
+          "PAYER-DEMO",
+          "TRACE001",
+          "PAY100",
+          "C100"
+        ]
+      ],
+      "findings": []
+    },
+    {
+      "claim_control": "C200",
+      "status": "REVIEW",
+      "submitted_charge": "80.00",
+      "remitted_payment": "50.00",
+      "remittance_identities": [
+        [
+          "PAYER-DEMO",
+          "TRACE001",
+          "PAY200",
+          "C200"
+        ]
+      ],
+      "findings": [
+        {
+          "code": "LINE_UNBALANCED",
+          "detail": "Line charge does not equal payment plus adjustments",
+          "line": "L200-A"
+        },
+        {
+          "code": "CLAIM_UNBALANCED",
+          "detail": "Claim charge does not equal payment plus total adjustments",
+          "line": null
+        }
+      ]
+    },
+    {
+      "claim_control": "C300",
+      "status": "REVIEW",
+      "submitted_charge": "40.00",
+      "remitted_payment": null,
+      "remittance_identities": [],
+      "findings": [
+        {
+          "code": "MISSING_REMITTANCE",
+          "detail": "No matching remittance",
+          "line": null
+        }
+      ]
+    },
+    {
+      "claim_control": "C900",
+      "status": "REVIEW",
+      "submitted_charge": null,
+      "remitted_payment": "20.00",
+      "remittance_identities": [
+        [
+          "PAYER-DEMO",
+          "TRACE001",
+          "PAY900",
+          "C900"
+        ]
+      ],
+      "findings": [
+        {
+          "code": "UNMATCHED_REMITTANCE",
+          "detail": "No submitted claim for this control",
+          "line": null
+        }
+      ]
+    }
+  ]
+}

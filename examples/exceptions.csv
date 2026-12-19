@@ -1,0 +1,5 @@
+claim_control,code,line_reference,detail
+C200,LINE_UNBALANCED,L200-A,Line charge does not equal payment plus adjustments
+C200,CLAIM_UNBALANCED,,Claim charge does not equal payment plus total adjustments
+C300,MISSING_REMITTANCE,,No matching remittance
+C900,UNMATCHED_REMITTANCE,,No submitted claim for this control
